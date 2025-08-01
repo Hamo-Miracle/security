@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+# Add any other dependencies your solution needs
+# For example:
+# transformers
+# torch
+# accelerate
